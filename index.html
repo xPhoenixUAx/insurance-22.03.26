@@ -1,0 +1,806 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Northbound Compare | Auto Insurance Comparison for U.S. Drivers
+    </title>
+    <meta
+      name="description"
+      content="Compare auto insurance providers, review coverage types, and request quotes through an independent U.S. comparison platform."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/home.js" defer></script>
+  </head>
+  <body class="page-home" data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" aria-label="Site header">
+      <div class="container header-shell">
+        <a class="brand" href="index.html" aria-label="Northbound Compare home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-copy">
+            <strong>Northbound Compare</strong>
+            <span>Auto insurance comparison platform</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary" data-open="false">
+          <ul>
+            <li><a href="index.html" data-nav="home">Home</a></li>
+            <li class="nav-dropdown" data-dropdown data-open="false">
+              <button
+                class="nav-dropdown__toggle"
+                type="button"
+                aria-expanded="false"
+                data-dropdown-toggle
+                data-nav="coverage"
+              >
+                <span>Services</span>
+                <span class="nav-dropdown__caret" aria-hidden="true"></span>
+              </button>
+              <ul class="nav-dropdown__menu" aria-label="Services menu">
+                <li><a href="coverage.html">Coverage Overview</a></li>
+                <li>
+                  <a href="liability-insurance.html">Liability Insurance</a>
+                </li>
+                <li><a href="full-coverage.html">Full Coverage</a></li>
+                <li>
+                  <a href="collision-insurance.html">Collision Insurance</a>
+                </li>
+                <li>
+                  <a href="comprehensive-insurance.html"
+                    >Comprehensive Insurance</a
+                  >
+                </li>
+                <li>
+                  <a href="uninsured-motorist.html">Uninsured Motorist</a>
+                </li>
+                <li><a href="sr22-insurance.html">SR-22 Insurance</a></li>
+              </ul>
+            </li>
+            <li><a href="about.html" data-nav="about">About</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="call-link"
+            href="tel:+18334852046"
+            aria-label="Call 833-485-2046"
+          >
+            <span class="call-link__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path
+                  d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1-.24c1.08.36 2.24.55 3.43.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.51a1 1 0 0 1 1 1c0 1.19.19 2.35.55 3.43a1 1 0 0 1-.24 1l-2.2 2.36Z"
+                ></path>
+              </svg>
+            </span>
+            <span>
+              <strong>833-485-2046</strong>
+              <small>Call to compare quotes</small>
+            </span>
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-label="Toggle menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <a
+      class="mobile-call"
+      href="tel:+18334852046"
+      aria-label="Call 833-485-2046"
+    >
+      <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+        <path
+          d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1-.24c1.08.36 2.24.55 3.43.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.51a1 1 0 0 1 1 1c0 1.19.19 2.35.55 3.43a1 1 0 0 1-.24 1l-2.2 2.36Z"
+        ></path>
+      </svg>
+    </a>
+
+    <main id="main-content">
+      <section class="section page-banner" data-reveal>
+        <div class="container home-hero__grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Independent comparison platform</p>
+            <h1>Compare Auto Insurance Options With More Clarity</h1>
+            <p>
+              Review providers, explore coverage types, and request quotes based
+              on your location and preferences.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#match-panel">Start Matching</a>
+              <a class="btn btn-secondary" href="coverage.html"
+                >Explore Coverage Types</a
+              >
+            </div>
+
+            <div class="hero-metrics" aria-label="Platform highlights">
+              <article class="hero-metric">
+                <strong>Coverage-first flow</strong>
+                <span
+                  >Start with the protection type, not a generic quote
+                  trap.</span
+                >
+              </article>
+              <article class="hero-metric">
+                <strong>Independent providers</strong>
+                <span
+                  >Compare licensed companies without the site posing as the
+                  insurer.</span
+                >
+              </article>
+              <article class="hero-metric">
+                <strong>User-controlled contact</strong>
+                <span
+                  >Review the path first, then decide who is worth speaking
+                  with.</span
+                >
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-panel surface">
+            <div class="hero-panel__intro">
+              <h2>Start with your ZIP</h2>
+              <p>Use your ZIP to narrow relevant quote paths.</p>
+            </div>
+
+            <form
+              class="hero-form"
+              data-home-form
+              aria-label="Quote matching request"
+            >
+              <div class="form-grid hero-form__row">
+                <div class="form-field">
+                  <label for="hero-zip">ZIP code</label>
+                  <input
+                    id="hero-zip"
+                    name="zip"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="5"
+                    pattern="[0-9]{5}"
+                    placeholder="10001"
+                    required
+                  />
+                </div>
+                <button class="btn btn-primary" type="submit">Compare</button>
+              </div>
+              <p class="hero-form__meta">
+                Free comparison request. No policy is issued on this site.
+              </p>
+              <p
+                class="form-feedback"
+                id="hero-feedback"
+                aria-live="polite"
+              ></p>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section match-panel" id="match-panel" data-reveal>
+        <div class="container">
+          <div class="match-panel__header">
+            <p class="eyebrow">Quick filter</p>
+            <h2>Configure your comparison request with more clarity</h2>
+            <p>
+              Set the basics first so the platform can narrow relevant quote
+              paths based on your coverage focus, location, and follow-up
+              preference.
+            </p>
+          </div>
+
+          <div class="match-layout">
+            <div class="match-steps">
+              <article class="match-step">
+                <div class="match-step__head">
+                  <span class="match-step__label">Step 1</span>
+                  <h3>Coverage parameters</h3>
+                </div>
+
+                <div class="match-grid">
+                  <article class="match-group" data-match-group="coverage">
+                    <h4>Coverage type</h4>
+                    <div class="match-choice-grid">
+                      <button
+                        class="match-choice is-selected"
+                        type="button"
+                        data-value="Liability"
+                      >
+                        Liability
+                      </button>
+                      <button
+                        class="match-choice"
+                        type="button"
+                        data-value="Full coverage"
+                      >
+                        Full coverage
+                      </button>
+                      <button class="match-choice" type="button" data-value="SR-22">
+                        SR-22
+                      </button>
+                    </div>
+                  </article>
+
+                  <article class="match-group" data-match-group="situation">
+                    <h4>Driver profile</h4>
+                    <div class="match-choice-grid">
+                      <button
+                        class="match-choice is-selected"
+                        type="button"
+                        data-value="Standard driver"
+                      >
+                        Standard
+                      </button>
+                      <button
+                        class="match-choice"
+                        type="button"
+                        data-value="New driver"
+                      >
+                        New driver
+                      </button>
+                      <button
+                        class="match-choice"
+                        type="button"
+                        data-value="High-risk driver"
+                      >
+                        High-risk
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              </article>
+
+              <article class="match-step">
+                <div class="match-step__head">
+                  <span class="match-step__label">Step 2</span>
+                  <h3>Contact preferences</h3>
+                </div>
+
+                <div class="match-grid">
+                  <article class="match-group">
+                    <h4>Location</h4>
+                    <label class="visually-hidden" for="match-location"
+                      >State or ZIP</label
+                    >
+                    <input
+                      id="match-location"
+                      type="text"
+                      placeholder="City, state, or ZIP"
+                      data-match-location
+                    />
+                    <small>Optional, useful for state filing or minimum-limit questions.</small>
+                  </article>
+
+                  <article class="match-group" data-match-group="contact">
+                    <h4>Preferred contact method</h4>
+                    <div class="match-choice-grid match-choice-grid--segmented">
+                      <button
+                        class="match-choice is-selected"
+                        type="button"
+                        data-value="Email"
+                      >
+                        Email
+                      </button>
+                      <button class="match-choice" type="button" data-value="Phone">
+                        Phone
+                      </button>
+                      <button class="match-choice" type="button" data-value="Text">
+                        Text
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              </article>
+            </div>
+
+            <aside class="match-sidebar">
+              <div class="match-summary" aria-live="polite">
+                <h3>Request summary</h3>
+                <dl class="match-summary__list">
+                  <div>
+                    <dt>Coverage</dt>
+                    <dd data-summary-coverage>Liability</dd>
+                  </div>
+                  <div>
+                    <dt>Driver profile</dt>
+                    <dd data-summary-situation>Standard</dd>
+                  </div>
+                  <div>
+                    <dt>Location</dt>
+                    <dd data-summary-location>Not provided</dd>
+                  </div>
+                  <div>
+                    <dt>Contact</dt>
+                    <dd data-summary-contact>Email</dd>
+                  </div>
+                </dl>
+
+                <div class="match-summary__note">
+                  These preferences help organize comparison paths before you
+                  decide whether to request quotes from any provider.
+                </div>
+
+                <a
+                  class="btn btn-primary"
+                  data-match-continue
+                  href="contact.html"
+                >
+                  Request Quote Options
+                </a>
+                <a class="btn btn-link" href="coverage.html"
+                  >Review coverage guides</a
+                >
+                <p class="visually-hidden" data-match-summary></p>
+                <p
+                  class="form-feedback"
+                  id="match-feedback"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <div class="match-assurance">
+                <h3>Platform privacy</h3>
+                <p>
+                  Your details stay within the comparison flow here. You stay in
+                  control of whether any quote request is sent to a provider.
+                </p>
+                <a href="about.html">How the platform works</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="coverage-explorer" data-reveal>
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <p class="eyebrow">Services</p>
+              <h2>
+                Explore service paths with a cleaner comparison view
+              </h2>
+              <p>
+                Each service below maps to a specific coverage category, so you
+                can review what it generally means and where quote differences
+                usually show up.
+              </p>
+            </div>
+            <a class="btn btn-secondary" href="coverage.html"
+              >View all coverage guides</a
+            >
+          </div>
+
+          <div class="coverage-grid">
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/liability.jpg"
+                  alt="Liability insurance service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>Liability</h3>
+              <p>
+                Usually compared to meet state requirements and review different
+                protection limits.
+              </p>
+              <a href="liability-insurance.html">View liability guide</a>
+            </article>
+
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/full-cover.jpg"
+                  alt="Full coverage service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>Full Coverage</h3>
+              <p>
+                Often reviewed by drivers who want liability, collision, and
+                comprehensive working together.
+              </p>
+              <a href="full-coverage.html">View full coverage guide</a>
+            </article>
+
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/colision.jpg"
+                  alt="Collision insurance service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>Collision</h3>
+              <p>
+                Focused on damage to your own vehicle after a crash, along with
+                deductible differences.
+              </p>
+              <a href="collision-insurance.html">View collision guide</a>
+            </article>
+
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/comprehensive.jpg"
+                  alt="Comprehensive insurance service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>Comprehensive</h3>
+              <p>
+                Compared when drivers want protection from theft, weather,
+                glass, or other non-collision loss.
+              </p>
+              <a href="comprehensive-insurance.html"
+                >View comprehensive guide</a
+              >
+            </article>
+
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/uninsured.jpg"
+                  alt="Uninsured motorist service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>Uninsured Motorist</h3>
+              <p>
+                Relevant when drivers want added protection if another driver
+                has little or no insurance.
+              </p>
+              <a href="uninsured-motorist.html"
+                >View uninsured motorist guide</a
+              >
+            </article>
+
+            <article class="coverage-card">
+              <figure class="coverage-card__media">
+                <img
+                  src="img/services/sr.jpg"
+                  alt="SR-22 service"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>SR-22</h3>
+              <p>
+                Usually compared when a state filing is needed and carrier
+                eligibility becomes part of the search.
+              </p>
+              <a href="sr22-insurance.html">View SR-22 guide</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <p class="eyebrow">How it works</p>
+              <h2>A more controlled route from inquiry to provider review</h2>
+              <p>
+                The platform is designed to keep the comparison process clear,
+                structured, and user-directed from the first filter to the
+                quote request stage.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card">
+              <div class="process-card__top">
+                <span class="process-step">1</span>
+                <span class="process-icon" aria-hidden="true">
+                  <i data-lucide="sliders-horizontal"></i>
+                </span>
+              </div>
+              <h3>Share basic details</h3>
+              <p>
+                Start with ZIP code, coverage interest, and any special context
+                such as a new-driver or SR-22 need.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <div class="process-card__top">
+                <span class="process-step">2</span>
+                <span class="process-icon" aria-hidden="true">
+                  <i data-lucide="layout-panel-top"></i>
+                </span>
+              </div>
+              <h3>Review matching options</h3>
+              <p>
+                Use the coverage pages and comparison flow to understand what
+                you want before the provider conversation begins.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <div class="process-card__top">
+                <span class="process-step">3</span>
+                <span class="process-icon" aria-hidden="true">
+                  <i data-lucide="phone-call"></i>
+                </span>
+              </div>
+              <h3>Choose who to contact</h3>
+              <p>
+                Providers remain independent. You decide which licensed
+                insurance companies are the right next step for a quote request.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-banner-section" data-reveal>
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-banner__content">
+              <p class="eyebrow">Next step</p>
+              <h2>Ready to compare quote options with more direction?</h2>
+            <p>
+              Use the comparison flow to narrow your path, then continue when
+              you are ready to request quotes from independent providers.
+            </p>
+            </div>
+
+            <a
+              class="cta-banner__pulse"
+              href="contact.html"
+              aria-label="Continue to quote request"
+            >
+              <i data-lucide="phone-call"></i>
+            </a>
+
+            <div class="cta-banner__media">
+              <img
+                src="img/banner.jpg"
+                alt="Auto insurance comparison banner"
+                width="1000"
+                height="667"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" data-reveal>
+        <div class="container faq-shell">
+          <div class="faq-intro surface">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions people ask before requesting quotes</h2>
+            <p class="lede">
+              A few simple answers to the questions people usually ask before
+              they move forward.
+            </p>
+            <div class="faq-intro__highlights">
+              <div class="faq-intro__item">
+                <span class="faq-intro__icon" aria-hidden="true">
+                  <i data-lucide="badge-check"></i>
+                </span>
+                <div>
+                  <strong>Clear from the start</strong>
+                  <p>We help you compare options, not sell a policy directly.</p>
+                </div>
+              </div>
+              <div class="faq-intro__item">
+                <span class="faq-intro__icon" aria-hidden="true">
+                  <i data-lucide="shield-check"></i>
+                </span>
+                <div>
+                  <strong>You stay in control</strong>
+                  <p>You decide if and when you want to move ahead with a provider.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-list" aria-label="Frequently asked questions">
+            <article class="accordion-item">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+                data-faq-trigger
+              >
+                <span>Is Northbound Compare an insurance company?</span>
+                <strong aria-hidden="true">+</strong>
+              </button>
+              <div class="accordion-panel" id="faq-panel-1">
+                No. Northbound Compare is a comparison platform. It helps you
+                explore coverage options, compare providers, and request quotes,
+                but it does not issue policies itself.
+              </div>
+            </article>
+
+            <article class="accordion-item">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                data-faq-trigger
+              >
+                <span>What happens after I request quotes?</span>
+                <strong aria-hidden="true">+</strong>
+              </button>
+              <div class="accordion-panel" id="faq-panel-2" hidden>
+                Once you share a few details, you can review the available path
+                and decide whether you want to continue with a provider for
+                quote details.
+              </div>
+            </article>
+
+            <article class="accordion-item">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                data-faq-trigger
+              >
+                <span>Do I have to contact every provider shown?</span>
+                <strong aria-hidden="true">+</strong>
+              </button>
+              <div class="accordion-panel" id="faq-panel-3" hidden>
+                No. The point is to help you narrow things down first. You can
+                choose the options that look relevant and ignore the rest.
+              </div>
+            </article>
+
+            <article class="accordion-item">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                data-faq-trigger
+              >
+                <span
+                  >How should I verify a provider before buying a policy?</span
+                >
+                <strong aria-hidden="true">+</strong>
+              </button>
+              <div class="accordion-panel" id="faq-panel-4" hidden>
+                Before you buy, it is smart to confirm licensing, coverage
+                details, deductibles, and final pricing directly with the
+                provider.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand__mark" aria-hidden="true"></span>
+            <strong>Northbound Compare</strong>
+            <p>
+              An independent comparison and matching platform for U.S. drivers
+              exploring auto insurance options from licensed providers.
+            </p>
+          </div>
+
+          <div>
+            <p class="footer-title">Navigation</p>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="coverage.html">Coverage Overview</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-title">Coverage</p>
+            <ul class="footer-list">
+              <li><a href="liability-insurance.html">Liability</a></li>
+              <li><a href="full-coverage.html">Full Coverage</a></li>
+              <li><a href="collision-insurance.html">Collision</a></li>
+              <li><a href="comprehensive-insurance.html">Comprehensive</a></li>
+              <li><a href="uninsured-motorist.html">Uninsured Motorist</a></li>
+              <li><a href="sr22-insurance.html">SR-22</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-title">Legal</p>
+            <ul class="footer-list">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-of-service.html">Terms of Service</a></li>
+              <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-meta">
+          <p>Service area: United States</p>
+          <p class="footer-operator">
+            Website Operator<br />
+            SHOPCANARY s.r.o.<br />
+            Rybn&aacute; 716/24, Star&eacute; M&#283;sto, 110 00 Praha 1, Czech Republic<br />
+            Company Registration No.: C 398373, Municipal Court in Prague
+          </p>
+          <p>
+            Disclaimer: This site is a free service to assist users in
+            connecting with insurance providers. We are not an insurance company
+            and do not issue policies. All providers are independent and users
+            should verify licensing and coverage details.
+          </p>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-year></span> Northbound Compare</span>
+          <span>Designed for comparison-first auto insurance shopping.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Northbound Compare an insurance company?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Northbound Compare is an independent comparison and matching platform. It does not issue insurance policies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after I request quotes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After sharing your preferences, you can review matching options and decide which licensed providers you want to contact for quote information."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to contact every provider shown?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The platform is structured so users stay in control and can choose which providers to contact."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I verify a provider before buying a policy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Users should verify licensing, final pricing, deductibles, and coverage details directly with the insurance provider before purchasing a policy."
+            }
+          }
+        ]
+      }
+    </script>
+  </body>
+</html>

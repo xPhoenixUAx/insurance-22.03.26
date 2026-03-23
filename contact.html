@@ -1,0 +1,296 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Northbound Compare</title>
+    <meta
+      name="description"
+      content="Contact Northbound Compare for quote-matching support, platform questions, and coverage page navigation."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </head>
+  <body class="page-contact" data-page="contact">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" aria-label="Site header">
+      <div class="container header-shell">
+        <a class="brand" href="index.html" aria-label="Northbound Compare home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-copy">
+            <strong>Northbound Compare</strong>
+            <span>Auto insurance comparison platform</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary" data-open="false">
+                    <ul>
+            <li><a href="index.html" data-nav="home">Home</a></li>
+            <li class="nav-dropdown" data-dropdown data-open="false">
+              <button
+                class="nav-dropdown__toggle"
+                type="button"
+                aria-expanded="false"
+                data-dropdown-toggle
+                data-nav="coverage"
+              >
+                <span>Services</span>
+                <span class="nav-dropdown__caret" aria-hidden="true"></span>
+              </button>
+              <ul class="nav-dropdown__menu" aria-label="Services menu">
+                <li><a href="coverage.html">Coverage Overview</a></li>
+                <li><a href="liability-insurance.html">Liability Insurance</a></li>
+                <li><a href="full-coverage.html">Full Coverage</a></li>
+                <li><a href="collision-insurance.html">Collision Insurance</a></li>
+                <li><a href="comprehensive-insurance.html">Comprehensive Insurance</a></li>
+                <li><a href="uninsured-motorist.html">Uninsured Motorist</a></li>
+                <li><a href="sr22-insurance.html">SR-22 Insurance</a></li>
+              </ul>
+            </li>
+            <li><a href="about.html" data-nav="about">About</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a class="call-link" href="tel:+18334852046" aria-label="Call 833-485-2046">
+            <span class="call-link__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path
+                  d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1-.24c1.08.36 2.24.55 3.43.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.51a1 1 0 0 1 1 1c0 1.19.19 2.35.55 3.43a1 1 0 0 1-.24 1l-2.2 2.36Z"
+                ></path>
+              </svg>
+            </span>
+            <span>
+              <strong>833-485-2046</strong>
+              <small>Call to compare quotes</small>
+            </span>
+          </a>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <a class="mobile-call" href="tel:+18334852046" aria-label="Call 833-485-2046">
+      <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+        <path
+          d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1-.24c1.08.36 2.24.55 3.43.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.51a1 1 0 0 1 1 1c0 1.19.19 2.35.55 3.43a1 1 0 0 1-.24 1l-2.2 2.36Z"
+        ></path>
+      </svg>
+    </a>
+
+    <main id="main-content">
+      <section class="section page-banner" data-reveal>
+        <div class="container contact-hero__grid">
+          <div class="section-title">
+            <p class="eyebrow">Contact</p>
+            <h1>Start a quote request or contact the platform</h1>
+            <p>
+              Use this page to request quote comparisons, ask a question about the platform, or choose how
+              you want to be contacted next. Northbound Compare does not issue policies.
+            </p>
+          </div>
+
+          <aside class="surface contact-hero__aside">
+            <h2>Quick contact</h2>
+            <p><strong>Phone:</strong> <a href="tel:+18334852046">833-485-2046</a></p>
+            <p><strong>Email:</strong> <a href="mailto:support@northboundcompare.com">support@northboundcompare.com</a></p>
+            <p><strong>Service area:</strong> United States</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="contact-form" data-reveal>
+        <div class="container contact-form-layout">
+          <div class="surface contact-form-card">
+            <p class="eyebrow">Quote request</p>
+            <h2>Tell us what you want to compare</h2>
+            <p>
+              Keep it simple. Share the basics, choose your preferred contact method, and use the response
+              flow to review the next step.
+            </p>
+
+            <form data-contact-form aria-label="Contact and quote request form">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" name="name" type="text" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-zip">ZIP code</label>
+                  <input
+                    id="contact-zip"
+                    name="zip"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="5"
+                    pattern="[0-9]{5}"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-coverage">Coverage focus</label>
+                  <select id="contact-coverage" name="coverage" required>
+                    <option value="Liability">Liability</option>
+                    <option value="Full coverage">Full coverage</option>
+                    <option value="SR-22">SR-22</option>
+                    <option value="Not sure">Not sure yet</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-profile">Driver profile</label>
+                  <select id="contact-profile" name="profile" required>
+                    <option value="Standard driver">Standard driver</option>
+                    <option value="New driver">New driver</option>
+                    <option value="High-risk driver">High-risk driver</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-method">Preferred contact method</label>
+                  <select id="contact-method" name="method" required>
+                    <option>Email</option>
+                    <option>Phone</option>
+                    <option>Text</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-detail" data-contact-detail-label>Email</label>
+                  <input
+                    id="contact-detail"
+                    name="contact_detail"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Anything else?</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Optional: tell us which coverage type or driver situation you want to compare."
+                ></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Submit Request</button>
+              <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-map-panel" aria-label="Office and service information">
+            <div class="surface contact-map-card">
+              <div class="contact-map-card__copy">
+                <p class="eyebrow">Map</p>
+                <h2>Platform reach</h2>
+                <p>
+                  Northbound Compare helps users across the United States review comparison paths and move
+                  into the next contact step more clearly.
+                </p>
+              </div>
+
+              <div class="contact-map-frame" aria-hidden="true">
+                <iframe
+                  title="Map showing Rybná 716/24, Prague"
+                  src="https://www.google.com/maps?q=Rybn%C3%A1%20716%2F24%2C%20110%2000%20Praha%201&z=15&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="visually-hidden" aria-hidden="true">
+      <div id="privacy-note">Privacy Policy</div>
+      <div id="terms-note">Terms of Service</div>
+      <div id="cookie-note">Cookie Policy</div>
+      <div id="licensing-note">Provider verification</div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand__mark" aria-hidden="true"></span>
+            <strong>Northbound Compare</strong>
+            <p>
+              An independent comparison and matching platform for U.S. drivers exploring auto insurance
+              options from licensed providers.
+            </p>
+          </div>
+
+          <div>
+            <p class="footer-title">Navigation</p>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="coverage.html">Coverage Overview</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-title">Coverage</p>
+            <ul class="footer-list">
+              <li><a href="liability-insurance.html">Liability</a></li>
+              <li><a href="full-coverage.html">Full Coverage</a></li>
+              <li><a href="collision-insurance.html">Collision</a></li>
+              <li><a href="comprehensive-insurance.html">Comprehensive</a></li>
+              <li><a href="uninsured-motorist.html">Uninsured Motorist</a></li>
+              <li><a href="sr22-insurance.html">SR-22</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-title">Legal</p>
+            <ul class="footer-list">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-of-service.html">Terms of Service</a></li>
+              <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-meta">
+          <p>Service area: United States</p>
+          <p class="footer-operator">
+            Website Operator<br />
+            SHOPCANARY s.r.o.<br />
+            Rybn&aacute; 716/24, Star&eacute; M&#283;sto, 110 00 Praha 1, Czech Republic<br />
+            Company Registration No.: C 398373, Municipal Court in Prague
+          </p>
+          <p>
+            Disclaimer: This site is a free service to assist users in connecting with insurance providers.
+            We are not an insurance company and do not issue policies. All providers are independent and
+            users should verify licensing and coverage details.
+          </p>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-year></span> Northbound Compare</span>
+          <span>Comparison support for U.S. auto insurance shoppers.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
